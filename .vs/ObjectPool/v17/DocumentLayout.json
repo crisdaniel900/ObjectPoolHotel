@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u2\\objectpool\\objectpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|solutionrelative:objectpool\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\objectpool\\objectpoolhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|solutionrelative:objectpool\\objectpoolhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\objectpool\\cuarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72FCF5A8-5537-417E-9122-948B34817ADC}|ObjectPool\\ObjectPool.csproj|solutionrelative:objectpool\\cuarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cuarto.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\Cuarto.cs",
+              "RelativeDocumentMoniker": "ObjectPool\\Cuarto.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\Cuarto.cs",
+              "RelativeToolTip": "ObjectPool\\Cuarto.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAiwCAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T22:01:13.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ObjectPoolHotel.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\ObjectPoolHotel.cs",
+              "RelativeDocumentMoniker": "ObjectPool\\ObjectPoolHotel.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\ObjectPoolHotel.cs",
+              "RelativeToolTip": "ObjectPool\\ObjectPoolHotel.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAgwEMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:59:29.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\Program.cs",
+              "RelativeDocumentMoniker": "ObjectPool\\Program.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u2\\ObjectPool\\ObjectPool\\Program.cs",
+              "RelativeToolTip": "ObjectPool\\Program.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwB8AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:59:05.623Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

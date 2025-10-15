@@ -1,0 +1,7 @@
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\bin\Debug\ObjectPool.exe.config
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\bin\Debug\ObjectPool.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\bin\Debug\ObjectPool.pdb
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\obj\Debug\ObjectPool.csproj.AssemblyReference.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\obj\Debug\ObjectPool.csproj.CoreCompileInputs.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\obj\Debug\ObjectPool.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u2\ObjectPool\ObjectPool\obj\Debug\ObjectPool.pdb
